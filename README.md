@@ -1,8 +1,8 @@
 # Thursday 26 November 2026 in one picture — v2
 
-[![news-image-20261126](https://img.shields.io/badge/make.fun-news--image--20261126-blue)](https://make.fun/c/news-image-20261126)
-[![mrizki158/news-image-20261126-v2](https://img.shields.io/badge/github-mrizki158%2Fnews--image--20261126--v2-black)](https://github.com/mrizki158/news-image-20261126-v2)
-[![make.fun](https://img.shields.io/badge/make.fun-r%2Fqe91xxve-gold)](https://make.fun/r/qe91xxve)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/mrizki158/news-image-20261126-v2/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/mrizki158/news-image-20261126-v2/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 One 1024×1024 front page summing up the world's news of **Thursday 26 November 2026** — 38 stories, 9 regions, every one from that day.
 
